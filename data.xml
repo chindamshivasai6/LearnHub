@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edustream>
+    <course>
+        <title>Full Stack Web Dev</title>
+        <instructor>Shivasai Chindam</instructor>
+        <price>99.00</price>
+        <rating>4.5</rating>
+    </course>
+</edustream>
